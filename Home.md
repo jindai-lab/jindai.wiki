@@ -6,7 +6,7 @@ What is Jindai?
 
 Highlights:
 
-- Jindai is customizable:
+- Jindai is customizable
   - your data, your deployment, your control
   - build workflows without coding
   - comply to your practice of researching
