@@ -21,4 +21,4 @@ Highlights:
 - Jindai is multimedial
   - support texts, images, and videos
   - highly efficient image storage through HDF5
-  - fetch data from files/network/social media
+  - fetch data from files/web pages/social media
