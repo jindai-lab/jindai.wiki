@@ -10,9 +10,9 @@ With a standalone MongoDB instance, running in a Docker container.
 
 There can be multiple file storage instances with the help of a reverse proxy, Nginx for example (see below for example configuration). Create several empty directories on your major (failing back) file storage instance, mapping accesses to them to respective instances, and you may easily extend your storage with least efforts. To be sure, you can always mount SMB/NFS through OS functionalities, but when it is difficult to handle with permission problems (as in LXC containers), running multiple storage instances can help.
 
-## Nginx example for reverse proxifing multiple storage instances
+## Nginx example for reverse proxifing
 
-```conf
+```nginx
 server {
         listen 80;
         server_name storage.localhost;
