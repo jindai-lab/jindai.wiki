@@ -23,7 +23,7 @@ server {
                 include proxy_params;
         }
 
-        location /file/dir_a {
+        location /file/dir_a { # note: if `dir_a` is not on `/` of `server-1`, you should also reverse proxify `/file/absolute/path/to/dir_a` to `server-1`.
                 proxy_pass http://server-1:8371;
                 include proxy_params;
         }
